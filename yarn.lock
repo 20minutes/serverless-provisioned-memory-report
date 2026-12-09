@@ -1011,10 +1011,10 @@
   resolved "https://registry.yarnpkg.com/@slack/types/-/types-3.3.1.tgz#3e33f61d4dcc131d9b2d09de9895e40ab45ae311"
   integrity sha512-F4JJd1SY5Nro1O6O4izMrBv0/IOpr+a8GGewr23tnP8zO1t9mWFLBjpNPv6nxuxhhw4JVRM9CPltBnLkZj7Ucw==
 
-"@slack/webhook@^8.1.0":
-  version "8.1.0"
-  resolved "https://registry.yarnpkg.com/@slack/webhook/-/webhook-8.1.0.tgz#3fbd4bbb184fa2b665797d09bfa0eb4e07278454"
-  integrity sha512-KyKEuxPvenjlJk5UIXr7rdzfw7KQAuCdW6uEU85iX8TCLW8XXtbdggF2xTifhScom8Ry+KV/XciKg2ciB+95MQ==
+"@slack/webhook@^8.1.1":
+  version "8.1.1"
+  resolved "https://registry.yarnpkg.com/@slack/webhook/-/webhook-8.1.1.tgz#5fdcb44c3a8bc69424ab171ce462856f73d36423"
+  integrity sha512-IdwKD62OglCk6bC2AVKxbbD6sx5PUjedIjBVn6QF+wl+Sel/eNcYBthOS16SIBddQpMp9YdmQHRPttxu+WIDvQ==
   dependencies:
     "@slack/logger" "^5.0.0"
     "@slack/types" "^3.3.1"
@@ -1110,19 +1110,12 @@
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.9.tgz#cf3f0e876d7bee15a93ab925b82bf570a3904a24"
   integrity sha512-GhdPgy1el4/ImP05X05Uw4cw2/M93BCUmnEvWZNStlCzEKME4Fkk+YpoA5OiHNQmoS7Cafb8Xa3Pya8m1Qrzeg==
 
-"@types/node@*":
+"@types/node@*", "@types/node@>=20":
   version "26.6.11"
   resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.11.tgz#17799a1ddc1edfc99222a906a0952b3c9be8794a"
   integrity sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==
   dependencies:
     undici-types "~8.9.0"
-
-"@types/node@>=20":
-  version "22.20.2"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-22.20.2.tgz#daae777b5f5965a587f50cc80d5364c2ddf27e36"
-  integrity sha512-xlvWf4Vs9n1PEVYwP1n4vvG07M6y8WgvJ2t0vbrWTmijsIHp1cS+uJ2kMIRdY3nHZK0nCYKrPeD171+SzF4/zw==
-  dependencies:
-    undici-types "~6.21.0"
 
 "@types/retry@0.12.0":
   version "0.12.0"
@@ -4168,11 +4161,6 @@ unbox-primitive@^1.1.0:
     has-bigints "^1.0.2"
     has-symbols "^1.1.0"
     which-boxed-primitive "^1.1.1"
-
-undici-types@~6.21.0:
-  version "6.21.0"
-  resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-6.21.0.tgz#691d00af3909be93a7faa13be61b3a5b50ef12cb"
-  integrity sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==
 
 undici-types@~8.9.0:
   version "8.9.0"
