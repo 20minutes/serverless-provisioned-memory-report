@@ -57,10 +57,10 @@
     "@smithy/types" "^4.17.2"
     tslib "^2.6.2"
 
-"@aws-sdk/client-cloudwatch-logs@^3.1194.0":
-  version "3.1194.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudwatch-logs/-/client-cloudwatch-logs-3.1194.0.tgz#65704e216a92130e48ee8a8c86d56dd03617b4bc"
-  integrity sha512-faYFApqYJt7ZyNW5JamGOcmt4TJ5rLizdOkg40+Yk/Ys9nlIXLKwTFvy+vVpWNTMtxxNJNnQlzKvFOpB9kNvPA==
+"@aws-sdk/client-cloudwatch-logs@^3.1197.0":
+  version "3.1197.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-cloudwatch-logs/-/client-cloudwatch-logs-3.1197.0.tgz#256e1e9e7200c30b46506ca6a04076dc68cb6def"
+  integrity sha512-3df/pALobVsun0W+9UHkSmWGU95iWwZBJi89ewZvALVtMOiXi/lseaMQF1SFpyGjSIHrv5/nvMWMI7b7oKNp6g==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
@@ -114,10 +114,10 @@
     "@smithy/types" "^4.17.2"
     tslib "^2.6.2"
 
-"@aws-sdk/client-lambda@^3.1194.0", "@aws-sdk/client-lambda@^3.975.0":
-  version "3.1194.0"
-  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1194.0.tgz#9e0e13f36eb0462adcb09384d15af49cc70e6672"
-  integrity sha512-0/V+n9qbxYm0ZUvlLA9VVKSJmkoVSRzkSuYgytsOozRqfjmYC3Pi52sapxvbLXlnIjM3fFX0FAQPZgd0zcCz4Q==
+"@aws-sdk/client-lambda@^3.1197.0", "@aws-sdk/client-lambda@^3.975.0":
+  version "3.1197.0"
+  resolved "https://registry.yarnpkg.com/@aws-sdk/client-lambda/-/client-lambda-3.1197.0.tgz#d055a8b32af0daa47fa58158e00653aadf6f6620"
+  integrity sha512-sZAcsqEbBHQcMDJNmrvwLuy/I9k13EU3ING8RnMjZeicAQ/DyUViqUcW+MWoWbDfgp8axUxnFwwpvxkqGkm+OQ==
   dependencies:
     "@aws-sdk/core" "^3.982.2"
     "@aws-sdk/credential-provider-node" "^3.973.2"
